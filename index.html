@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amani Ahmed | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">Amani<span>.</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#feedback" class="nav-link">Feedback</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="Toggle dark and light mode">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-image reveal">
+            <div class="profile-ring">
+              <img src="assets/photo_2026-05-01_12-40-08.jpg" alt="Amani Ahmed profile" />
+            </div>
+          </div>
+          <div class="hero-content reveal">
+            <p class="intro-line">Welcome to my portfolio</p>
+            <h1 class="hero-title">I am Amani Ahmed</h1>
+            <p class="hero-subtitle">Flutter &amp; Mobile Developer</p>
+            <p class="hero-desc">
+              Creative Flutter developer focused on building scalable, high-performance mobile applications with stunning UI and smooth user experience.
+            </p>
+            <div class="hero-actions">
+              <a href="#" class="btn btn-primary">View CV</a>
+              <a href="#projects" class="btn btn-outline">View Projects</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about-image reveal">
+            <img src="assets/photo_2026-05-01_12-40-08.jpg" alt="About Amani Ahmed" />
+          </div>
+          <div class="about-content reveal">
+            <h2>About Me</h2>
+            <p>
+              Passionate Flutter developer dedicated to crafting modern, responsive, and high-performance mobile applications. I constantly strive to improve my skills and explore new technologies.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Education</h2>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-card">
+                <h3>Faculty of Computer Science - Zagazig University</h3>
+                <p><strong>Major:</strong> Computer Science</p>
+                <p><strong>Graduation:</strong> 2027</p>
+                <p><strong>GPA:</strong> 3.5</p>
+                <p>
+                  <strong>Courses:</strong> Programming, Data Structures, Mobile Development, Algorithms, Databases
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <span>📱 Flutter</span>
+                <span>100%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-fill" data-progress="100"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <span>🎯 Dart</span>
+                <span>100%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-fill" data-progress="100"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <span>🔥 Firebase</span>
+                <span>80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-fill" data-progress="80"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <span>🎨 UI/UX Basics</span>
+                <span>50%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-fill" data-progress="50"></div>
+              </div>
+            </div>
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <span>🧠 Git &amp; GitHub</span>
+                <span>100%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-fill" data-progress="100"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img src="assets/OIP.webp" alt="E-commerce App project preview" />
+              </div>
+              <div class="project-body">
+                <h3>E-commerce App</h3>
+                <p>
+                  Developed a full-featured e-commerce mobile application using Flutter with Cubit state management and REST API integration for authentication, products, and cart functionality.
+                </p>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-outline">Preview</a>
+                <a href="#" class="btn btn-primary">Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img src="assets/download.webp" alt="Todo App project preview" />
+              </div>
+              <div class="project-body">
+                <h3>Todo App</h3>
+                <p>
+                  Built a task management app with Flutter using Cubit for state management. Supports adding, updating, and deleting tasks with smooth UI experience.
+                </p>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-outline">Preview</a>
+                <a href="#" class="btn btn-primary">Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img src="assets/22bbc9101782941.5f28451fa57f4.png" alt="News App project preview" />
+              </div>
+              <div class="project-body">
+                <h3>News App</h3>
+                <p>
+                  Created a news app using Flutter and APIs to fetch real-time news. Implemented Cubit for state handling and clean categorized UI.
+                </p>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-outline">Preview</a>
+                <a href="#" class="btn btn-primary">Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Services</h2>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <h3>📲 Mobile App Development</h3>
+              <p>Building fast, scalable, and modern Flutter mobile apps from scratch.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>🖌 UI Design</h3>
+              <p>Designing clean interfaces focused on usability and visual quality.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>🛠 Bug Fixing</h3>
+              <p>Diagnosing and resolving performance and logic issues effectively.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>🚀 App Improvement</h3>
+              <p>Enhancing existing applications with smoother UX and maintainable code.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="feedback" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Feedback</h2>
+          <div class="feedback-grid">
+            <article class="feedback-card reveal">
+              <img src="assets/d2f2728f2e1a3da2a5abd0f631e7ee1a.jpg" alt="Client 1" />
+              <h3>Fathy ahmed</h3>
+              <p class="stars">★★★★★</p>
+              <p>"Amazing developer with clean UI and smooth performance!"</p>
+            </article>
+            <article class="feedback-card reveal">
+              <img src="assets/d2f2728f2e1a3da2a5abd0f631e7ee1a.jpg" alt="Client 2" />
+              <h3> Ahmed hassan</h3>
+              <p class="stars">★★★★★</p>
+              <p>"Very professional and creative Flutter developer."</p>
+            </article>
+            <article class="feedback-card reveal">
+              <img src="assets/d2f2728f2e1a3da2a5abd0f631e7ee1a.jpg" alt="Client 3" />
+              <h3>Hassan Ali</h3>
+              <p class="stars">★★★★★</p>
+              <p>"Delivered high-quality work with excellent attention to detail."</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Contact</h2>
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <a href="https://wa.me/201069831123" target="_blank" rel="noopener noreferrer">WhatsApp: 01069831123</a>
+              <a href="#">Email: your-email@example.com</a>
+              <a href="#">LinkedIn: your-linkedin</a>
+              <a href="#">GitHub: your-github</a>
+            </div>
+            <form class="contact-form reveal">
+              <input type="text" placeholder="Name" required />
+              <input type="email" placeholder="Email" required />
+              <textarea rows="5" placeholder="Message" required></textarea>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-line"></div>
+        <p>&copy; 2026 Amani Ahmed. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
